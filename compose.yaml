@@ -1,0 +1,15 @@
+services:
+  api_service:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - MONGO_URI=${MONGO_URI}
+
+  db_service:
+    image: mongo:8.0
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

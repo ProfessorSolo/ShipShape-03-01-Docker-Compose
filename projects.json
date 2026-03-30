@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Professor Solo Portfolio",
+    "slug": "professor-solo-portfolio",
+    "category": "web-development",
+    "featured": true
+  },
+  {
+    "title": "Node Expense Tracker",
+    "slug": "node-expense-tracker",
+    "category": "backend",
+    "featured": false
+  },
+  {
+    "title": "DevOps Course Site",
+    "slug": "devops-course-site",
+    "category": "teaching",
+    "featured": true
+  }
+]

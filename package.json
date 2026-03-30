@@ -1,0 +1,26 @@
+{
+  "name": "shipshape-03-01-docker-compose",
+  "version": "1.0.0",
+  "description": "A simple Node.js portfolio API that uses MongoDB for data storage.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ProfessorSolo/ShipShape-03-01-Docker-Compose.git"
+  },
+  "keywords": [],
+  "author": "Joshua Solomon (Professor Solo)",
+  "license": "ShipShape Learner License 1.0 (ShipShape-LEARN-1.0)",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ProfessorSolo/ShipShape-03-01-Docker-Compose/issues"
+  },
+  "homepage": "https://github.com/ProfessorSolo/ShipShape-03-01-Docker-Compose#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3"
+  }
+}
